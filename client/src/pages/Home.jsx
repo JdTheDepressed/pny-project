@@ -35,20 +35,32 @@ const reasons = [
 function Home() {
   return (
     <>
-      <section className="hero">
-  <div className="hero-text">
-    <p className="tag">Admissions open every month</p>
-    <h1>IT and AI Training Institute in Pakistan</h1>
-    <p>
-      100+ certified courses in development, marketing, design,
-      cybersecurity and AI, with real projects and job support.
+      <section className="hero-new">
+  <div className="hero-left">
+    <p className="hero-tag">Admissions open every month</p>
+    <h1>TechNest: IT and AI Training Institute in Pakistan</h1>
+    <p className="hero-desc">
+      TechNest is an IT training institute with 100+ certified courses in
+      development, marketing, design, cybersecurity and AI. Every course
+      is taught with AI tools built in and ends with a real project.
     </p>
     <div className="hero-buttons">
-      <Link to="/enroll" className="btn btn-orange">Enroll Now</Link>
-      <Link to="/courses" className="btn btn-outline-white">Explore Courses</Link>
+      <Link to="/enroll" className="btn btn-dark">Enroll Now →</Link>
+      <Link to="/courses" className="btn btn-light">Explore Courses</Link>
+    </div>
+    <div className="hero-points">
+      <span>✔ Courses taught with AI tools</span>
+      <span>✔ Portfolio-ready projects</span>
     </div>
   </div>
-  <img src="/images/hero.jpg" alt="Students learning" className="hero-img" />
+
+  <div className="hero-image-frame">
+    <img
+      src="/images/hero.jpg"
+      alt="TechNest students"
+      onError={(e) => (e.target.style.display = 'none')}
+    />
+  </div>
 </section>
 
       <section className="section">

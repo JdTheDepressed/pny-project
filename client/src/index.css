@@ -13,11 +13,18 @@ ul { list-style: none; }
   background: #0b2a6f;
   color: white;
   display: flex;
-  justify-content: flex-end;
-  gap: 24px;
-  padding: 8px 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 28px;
+  padding: 10px 40px;
   font-size: 14px;
 }
+.topbar-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.topbar-item:hover { color: #fdba74; }
 
 .navbar {
   display: flex;
@@ -288,4 +295,185 @@ ul { list-style: none; }
   .footer-grid { grid-template-columns: 1fr; }
   .footer { padding: 30px 16px; }
   .stats h2 { font-size: 30px; }
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 24px;
+  border: 2px solid transparent;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease,
+    background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: translateY(0) scale(0.97); }
+.btn:focus-visible { outline: 3px solid #fdba74; outline-offset: 2px; }
+.btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+.btn-orange {
+  background: #f97316;
+  color: white;
+  box-shadow: 0 4px 12px rgba(249, 115, 22, 0.35);
+}
+.btn-orange:hover {
+  background: #ea580c;
+  box-shadow: 0 8px 18px rgba(249, 115, 22, 0.45);
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: #0b2a6f;
+  color: #0b2a6f;
+}
+.btn-outline:hover {
+  background: #0b2a6f;
+  color: white;
+  box-shadow: 0 8px 18px rgba(11, 42, 111, 0.3);
+}
+
+.btn-outline-white {
+  border-color: white;
+  color: white;
+}
+.btn-outline-white:hover {
+  background: white;
+  color: #0b2a6f;
+}
+
+/* ---------- Nav links ---------- */
+.nav-links a {
+  position: relative;
+  padding: 6px 0;
+  transition: color 0.2s ease;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: #f97316;
+  transition: width 0.25s ease;
+}
+.nav-links a:hover { color: #f97316; }
+.nav-links a:hover::after,
+.nav-links a.active::after { width: 100%; }
+
+/* ---------- New hero ---------- */
+.hero-new {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 50px;
+  padding: 70px 60px;
+  background-color: #f8fafc;
+  background-image:
+    linear-gradient(rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+  background-size: 34px 34px;
+}
+
+.hero-tag {
+  color: #f97316;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.hero-new h1 {
+  font-size: clamp(34px, 4.6vw, 56px);
+  font-weight: 800;
+  line-height: 1.12;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+.hero-desc {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #475569;
+  max-width: 560px;
+}
+
+.hero-new .hero-buttons { margin-top: 28px; }
+
+.btn-dark {
+  background: #0f172a;
+  color: white;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.25);
+}
+.btn-dark:hover {
+  background: #1e293b;
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.35);
+}
+
+.btn-light {
+  background: white;
+  border-color: #e2e8f0;
+  color: #0f172a;
+}
+.btn-light:hover {
+  border-color: #0f172a;
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.12);
+}
+
+.hero-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 24px;
+  font-size: 14px;
+  color: #475569;
+}
+
+.hero-image-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  padding: 14px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.12);
+}
+.hero-image-frame::before {
+  content: 'Image space\A 1200 × 1200 px';
+  white-space: pre;
+  position: absolute;
+  inset: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border: 2px dashed #cbd5e1;
+  border-radius: 14px;
+  color: #94a3b8;
+  font-weight: 600;
+  line-height: 1.8;
+}
+.hero-image-frame img {
+  position: absolute;
+  inset: 14px;
+  width: calc(100% - 28px);
+  height: calc(100% - 28px);
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+@media (max-width: 900px) {
+  .hero-new {
+    grid-template-columns: 1fr;
+    padding: 50px 24px;
+    text-align: center;
+  }
+  .hero-desc { margin: 0 auto; }
+  .hero-new .hero-buttons,
+  .hero-points { justify-content: center; }
+  .hero-image-frame { max-width: 460px; margin: 0 auto; }
 }
