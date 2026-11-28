@@ -215,3 +215,39 @@ ul { list-style: none; }
 
 .user-name { font-weight: 600; color: #0b2a6f; align-self: center; }
 .logout-btn { background: white; cursor: pointer; font-size: 15px; }
+
+.page-banner {
+  background: linear-gradient(135deg, #0b2a6f, #1d4ed8);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+.page-banner h1 { font-size: 38px; margin-bottom: 8px; }
+
+.about-grid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+.left-title { color: #0b2a6f; margin-bottom: 16px; }
+.about-text { line-height: 1.7; color: #4b5563; margin-bottom: 14px; }
+.about-box {
+  background: #0b2a6f;
+  color: white;
+  padding: 30px;
+  border-radius: 10px;
+}
+.about-box h3 { color: #fdba74; margin-bottom: 10px; }
+.about-box p { line-height: 1.6; }
+
+.enroll-box { max-width: 520px; margin: 0 auto; }
+.contact-form select {
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 15px;
+  background: white;
+}

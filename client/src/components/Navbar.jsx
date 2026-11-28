@@ -27,16 +27,17 @@ function Navbar() {
         </ul>
         <div className="nav-buttons">
           {user ? (
-            <>
-              <span className="user-name">Hi, {user.name}</span>
-              <button onClick={handleLogout} className="btn btn-outline logout-btn">Logout</button>
-            </>
-          ) : (
-            <>
-              <NavLink to="/login" className="btn btn-outline">Login</NavLink>
-              <NavLink to="/signup" className="btn btn-orange">Enroll Now</NavLink>
-            </>
-          )}
+  <>
+    <span className="user-name">Hi, {user.name}</span>
+    <NavLink to="/enroll" className="btn btn-orange">Enroll Now</NavLink>
+    <button onClick={handleLogout} className="btn btn-outline logout-btn">Logout</button>
+  </>
+) : (
+  <>
+    <NavLink to="/login" className="btn btn-outline">Login</NavLink>
+    <NavLink to="/enroll" className="btn btn-orange">Enroll Now</NavLink>
+  </>
+)}
         </div>
       </nav>
     </header>

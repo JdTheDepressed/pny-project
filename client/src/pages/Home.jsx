@@ -44,7 +44,7 @@ function Home() {
       cybersecurity and AI, with real projects and job support.
     </p>
     <div className="hero-buttons">
-      <Link to="/signup" className="btn btn-orange">Enroll Now</Link>
+      <Link to="/enroll" className="btn btn-orange">Enroll Now</Link>
       <Link to="/courses" className="btn btn-outline-white">Explore Courses</Link>
     </div>
   </div>
