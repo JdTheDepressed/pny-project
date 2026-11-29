@@ -50,7 +50,9 @@ function Navbar() {
       </div>
 
       <nav className="navbar">
-        <NavLink to="/" className="logo">TechNest</NavLink>
+        <NavLink to="/" className="logo">
+  <img src="/images/logo-nav.png" alt="TechNest Training Institute" />
+</NavLink>
         <ul className="nav-links">
           <li><NavLink to="/">Home</NavLink></li>
           <li><NavLink to="/courses">Courses</NavLink></li>

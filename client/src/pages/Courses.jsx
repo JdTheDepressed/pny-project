@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import axios from 'axios'
 
 function Courses() {
@@ -26,15 +27,21 @@ function Courses() {
     category === 'All' ? courses : courses.filter((c) => c.category === category)
 
   return (
-    <section className="section">
-      <h2 className="section-title">Our Courses</h2>
-      <p className="section-sub">Choose a course and start learning today.</p>
+    <section className="courses-section">
+      <div className="courses-head">
+        <span className="pill">Our Courses</span>
+        <h2 className="courses-title">Choose a course and start learning today</h2>
+        <p className="courses-sub">
+          Practical, project-based courses taught with AI tools, from short
+          certifications to six month programs.
+        </p>
+      </div>
 
-      <div className="filters">
+      <div className="course-filters">
         {categories.map((c) => (
           <button
             key={c}
-            className={category === c ? 'filter active' : 'filter'}
+            className={category === c ? 'chip active' : 'chip'}
             onClick={() => setCategory(c)}
           >
             {c}
@@ -45,16 +52,31 @@ function Courses() {
       {loading && <p className="center-text">Loading courses...</p>}
       {error && <p className="center-text error">{error}</p>}
 
-      <div className="grid grid-3">
-        {shown.map((c) => (
-          <div className="card" key={c._id}>
+      <div className="courses-grid">
+        {shown.map((c, i) => (
+          <div
+            className="course-card"
+            key={c._id}
+            style={{ animationDelay: Math.min(i, 8) * 0.05 + 's' }}
+          >
             <span className="badge">{c.category}</span>
             <h3>{c.title}</h3>
-            <p>{c.description}</p>
-            <p className="course-meta">
-              {c.duration} · {c.level}
-            </p>
-            <p className="course-fee">Rs. {c.fee.toLocaleString()}</p>
+            <p className="course-desc">{c.description}</p>
+
+            <div className="course-info">
+              <span>{c.duration}</span>
+              <span>{c.level}</span>
+            </div>
+
+            <div className="course-bottom">
+              <span className="course-fee">Rs. {c.fee.toLocaleString()}</span>
+              <Link
+                to={'/enroll?course=' + encodeURIComponent(c.title)}
+                className="btn btn-orange btn-sm"
+              >
+                Enroll Now
+              </Link>
+            </div>
           </div>
         ))}
       </div>
