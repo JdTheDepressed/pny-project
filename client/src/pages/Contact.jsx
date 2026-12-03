@@ -22,8 +22,8 @@ const infoItems = [
     ),
   },
   {
-    label: 'UAN',
-    value: '0300-0000000',
+    label: 'Contact',
+    value: ' +92 332 0401924',
     href: 'tel:+920300000000',
     icon: (
       <Icon>
