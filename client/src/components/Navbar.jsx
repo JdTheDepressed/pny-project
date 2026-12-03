@@ -39,13 +39,13 @@ function Navbar() {
     <header>
       <div className="topbar">
         <a href="tel:+920300000000" className="topbar-item">
-          <PhoneIcon /> UAN: 0300-0000000
+          <PhoneIcon />  +92 332 0401924
         </a>
         <a href="mailto:alhamdullilahx63@gmail.com" className="topbar-item">
           <MailIcon /> alhamdullilahx63@gmail.com
         </a>
         <a href="https://wa.me/923320401924" target="_blank" rel="noreferrer" className="topbar-item">
-          <ChatIcon /> 0332-0401924
+          <ChatIcon />  +92 332 0401924
         </a>
       </div>
 
