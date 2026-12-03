@@ -45,7 +45,7 @@ function Footer() {
         <div className="footer-col">
           <h4>Head Office</h4>
           <p className="footer-text">Wahdat Road, Lahore, Pakistan</p>
-          <a href="tel:+920300000000">UAN: 0300-0000000</a>
+          <a href="tel:+920300000000"> +92 332 0401924</a>
           <a href="https://wa.me/923320401924" target="_blank" rel="noreferrer">
             WhatsApp: 0332-0401924
           </a>
